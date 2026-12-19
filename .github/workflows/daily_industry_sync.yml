@@ -1,0 +1,39 @@
+name: Daily Industry Report Cloud Sync
+
+on:
+  workflow_dispatch:
+  schedule:
+    # 台北時間 07:15、12:15、20:15 自動執行
+    - cron: '15 23 * * *'
+    - cron: '15 4 * * *'
+    - cron: '15 12 * * *'
+
+permissions:
+  contents: write
+
+concurrency: daily-industry-cloud
+
+jobs:
+  sync-and-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Refresh RSS, GitHub sync and 90-day heat history
+        run: |
+          python -c "import fetcher, github_sync, heat_history; fetcher.refresh_all_news(); github_sync.sync_all_github(); heat_history.record_daily_snapshot()"
+      - name: Build mobile GitHub Pages report
+        run: python github-cloud/build_mobile_page.py
+      - name: Commit updated data and mobile page
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/heat_history.json docs/index.html
+          git diff --cached --quiet && exit 0
+          git commit -m 'chore: update daily industry report snapshot'
+          git push origin HEAD:main
