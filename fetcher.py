@@ -176,8 +176,8 @@ def config_version() -> str:
 
 _EMPTY_STORE: dict[str, Any] = {"version": 1, "collected_utc": None, "collected_tpe": None, "feed_status": [], "items": []}
 _STORE_LOCK = threading.RLock()
-# 使用者點開原文、請 Gemini 整理後才有的欄位；背景更新寫回時不能被蓋掉
-_PRESERVE_FIELDS = ("excerpt", "gemini_summary")
+# 使用者點開原文後才有的欄位；背景更新寫回時不能被蓋掉
+_PRESERVE_FIELDS = ("excerpt",)
 
 
 def _db_connect() -> sqlite3.Connection:
@@ -224,14 +224,14 @@ def _write_db(store: dict[str, Any]) -> None:
     conn = _db_connect()
     try:
         with conn:
-            # 保留使用者已抓過的原文節錄／Gemini 整理（避免與背景更新同時寫入時被蓋掉）
+            # 保留使用者已抓過的原文節錄（避免與背景更新同時寫入時被蓋掉）
             existing: dict[str, dict[str, Any]] = {}
             for iid, data in conn.execute("SELECT id, data FROM items"):
                 try:
                     row = json.loads(data)
                 except Exception:
                     continue
-                if row.get("evidence_type") == "article_excerpt" or row.get("gemini_summary"):
+                if row.get("evidence_type") == "article_excerpt":
                     existing[iid] = row
             seen: set[str] = set()
             rows_out = []
