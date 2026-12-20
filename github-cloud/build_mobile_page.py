@@ -95,8 +95,6 @@ def build() -> pathlib.Path:
   header{{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px;}}
   h1{{font-size:1.18rem;font-weight:700;}}
   .muted{{color:var(--muted);font-size:.78rem;}}
-  .top-links{{display:flex;gap:6px;}}
-  .tlink{{text-decoration:none;font-size:.76rem;padding:4px 9px;border-radius:999px;background:var(--card);border:1px solid var(--border);color:#bae6fd;}}
   .search{{width:100%;background:#0a101d;border:1px solid var(--border);color:var(--text);border-radius:9px;padding:9px 12px;font-size:.92rem;margin-bottom:9px;outline:none;}}
   .search:focus{{border-color:var(--cyan);}}
   .tabs,.cats,.heat{{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding-bottom:6px;margin-bottom:4px;}}
@@ -122,10 +120,6 @@ def build() -> pathlib.Path:
     <div>
       <h1>全球資訊掌握</h1>
       <div class="muted" id="updInfo">載入中…</div>
-    </div>
-    <div class="top-links">
-      <a class="tlink" href="https://muse.ai" target="_blank" rel="noopener">Muse</a>
-      <a class="tlink" href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>
     </div>
   </header>
   <input class="search" id="q" type="search" placeholder="搜尋關鍵字：欣興、新代、CoWoS、機器人…" />
