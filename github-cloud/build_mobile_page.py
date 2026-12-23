@@ -48,14 +48,14 @@ def build() -> pathlib.Path:
         title = str(it.get("title_zh") or it.get("title") or "").strip()
         summary = str(it.get("summary_zh") or it.get("summary") or "").strip()
         hay = f"{title} {it.get('title', '')} {summary}".casefold()
-        matched_h = [
-            (h["code"] or h["name"])
+        # 第 2 項：只留布林標記，持股代號/名稱絕不寫進產出檔案
+        is_holding = any(
+            (h["code"] and h["code"].casefold() in hay) or (h["name"] and h["name"].casefold() in hay)
             for h in holdings
-            if (h["code"] and h["code"].casefold() in hay) or (h["name"] and h["name"].casefold() in hay)
-        ]
-        if not matched_h and pdt < cutoff_7d:
+        )
+        if not is_holding and pdt < cutoff_7d:
             continue
-        if matched_h and pdt < cutoff_14d:
+        if is_holding and pdt < cutoff_14d:
             continue
         compact_items.append(
             {
@@ -66,18 +66,18 @@ def build() -> pathlib.Path:
                 "u": str(it.get("url") or "#"),
                 "g": it.get("tags") or [],
                 "m": summary[:180],
-                "h": matched_h,
+                "h": 1 if is_holding else 0,
                 "n": pdt >= cutoff_24h,
             }
         )
         if len(compact_items) >= 450:
             break
 
+    # 第 2 項：payload 不含 holdings 清單（避免推上 GitHub Pages 時公開持股）
     payload = {
         "updated": updated_str,
         "history_days": len(hist.get("days", {})),
         "categories": categories,
-        "holdings": holdings,
         "items": compact_items,
     }
     data_json = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
@@ -165,7 +165,7 @@ function renderList() {{
   const kw = q.trim().toLowerCase();
   const rows = DATA.items.filter(it => {{
     if (tab === "tw" && it.r !== "TW") return false;
-    if (tab === "holdings" && !(it.h && it.h.length)) return false;
+    if (tab === "holdings" && !it.h) return false;
     if (tab === "24h" && !it.n) return false;
     if (cat !== "all" && !(it.g||[]).includes(cat)) return false;
     if (kw && !(`${{it.t}} ${{it.s}} ${{it.m}}`).toLowerCase().includes(kw)) return false;
@@ -176,7 +176,7 @@ function renderList() {{
     <a class="card" href="${{esc(it.u)}}" target="_blank" rel="noopener">
       <div class="meta">
         <span class="badge">${{esc(it.r)}}</span>
-        ${{(it.h||[]).map(h=>`<span class="badge badge-h">${{esc(h)}}</span>`).join("")}}
+        ${{it.h ? `<span class="badge badge-h">持股</span>` : ""}}
         <span>${{esc(it.s)}}</span>
         <span>· ${{esc(it.d)}}</span>
       </div>
