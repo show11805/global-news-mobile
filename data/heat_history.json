@@ -396,7 +396,7 @@
       "all": {
         "robotics": 24,
         "pcb": 40,
-        "semi": 72,
+        "semi": 71,
         "optics": 15,
         "server": 21,
         "csp": 65,
@@ -427,7 +427,7 @@
         "robotics": 30,
         "pcb": 67,
         "semi": 71,
-        "optics": 13,
+        "optics": 12,
         "server": 28,
         "csp": 78,
         "tw_policy": 0,
@@ -456,7 +456,7 @@
       "all": {
         "robotics": 35,
         "pcb": 42,
-        "semi": 91,
+        "semi": 92,
         "optics": 16,
         "server": 24,
         "csp": 74,
@@ -488,7 +488,7 @@
         "pcb": 27,
         "semi": 32,
         "optics": 23,
-        "server": 13,
+        "server": 12,
         "csp": 40,
         "tw_policy": 0,
         "us_policy": 3,
@@ -516,16 +516,16 @@
       "all": {
         "robotics": 13,
         "pcb": 15,
-        "semi": 22,
+        "semi": 21,
         "optics": 7,
-        "server": 7,
+        "server": 5,
         "csp": 40,
         "tw_policy": 1,
         "us_policy": 1,
         "fed": 0,
-        "finance": 2,
-        "materials": 7,
-        "traditional": 5
+        "finance": 1,
+        "materials": 6,
+        "traditional": 4
       },
       "tw": {
         "robotics": 0,
@@ -537,37 +537,37 @@
         "tw_policy": 0,
         "us_policy": 0,
         "fed": 0,
-        "finance": 2,
-        "materials": 7,
-        "traditional": 4
+        "finance": 1,
+        "materials": 6,
+        "traditional": 3
       }
     },
     "2026-12-27": {
       "all": {
         "robotics": 19,
         "pcb": 25,
-        "semi": 73,
+        "semi": 72,
         "optics": 0,
-        "server": 16,
+        "server": 17,
         "csp": 43,
         "tw_policy": 2,
         "us_policy": 1,
         "fed": 0,
-        "finance": 3,
+        "finance": 4,
         "materials": 2,
         "traditional": 11
       },
       "tw": {
         "robotics": 1,
-        "pcb": 8,
+        "pcb": 9,
         "semi": 3,
         "optics": 0,
-        "server": 4,
+        "server": 5,
         "csp": 1,
         "tw_policy": 0,
         "us_policy": 0,
         "fed": 0,
-        "finance": 2,
+        "finance": 3,
         "materials": 1,
         "traditional": 11
       }
@@ -575,63 +575,63 @@
     "2026-12-28": {
       "all": {
         "robotics": 86,
-        "pcb": 34,
-        "semi": 135,
-        "optics": 28,
+        "pcb": 33,
+        "semi": 136,
+        "optics": 27,
         "server": 38,
-        "csp": 61,
+        "csp": 60,
         "tw_policy": 23,
-        "us_policy": 28,
+        "us_policy": 25,
         "fed": 16,
-        "finance": 30,
+        "finance": 28,
         "materials": 12,
-        "traditional": 16
+        "traditional": 17
       },
       "tw": {
         "robotics": 24,
-        "pcb": 19,
+        "pcb": 18,
         "semi": 49,
-        "optics": 14,
+        "optics": 13,
         "server": 24,
         "csp": 4,
         "tw_policy": 22,
-        "us_policy": 24,
+        "us_policy": 21,
         "fed": 16,
-        "finance": 27,
+        "finance": 25,
         "materials": 10,
-        "traditional": 15
+        "traditional": 16
       }
     },
     "2026-12-29": {
       "all": {
         "robotics": 9,
-        "pcb": 3,
-        "semi": 19,
-        "optics": 7,
-        "server": 9,
-        "csp": 12,
+        "pcb": 4,
+        "semi": 23,
+        "optics": 8,
+        "server": 11,
+        "csp": 14,
         "tw_policy": 3,
-        "us_policy": 12,
-        "fed": 6,
+        "us_policy": 15,
+        "fed": 8,
         "finance": 7,
         "materials": 2,
         "traditional": 1
       },
       "tw": {
         "robotics": 4,
-        "pcb": 1,
-        "semi": 9,
-        "optics": 7,
+        "pcb": 2,
+        "semi": 11,
+        "optics": 8,
         "server": 5,
         "csp": 3,
         "tw_policy": 3,
-        "us_policy": 10,
-        "fed": 6,
+        "us_policy": 13,
+        "fed": 8,
         "finance": 7,
         "materials": 2,
         "traditional": 1
       }
     }
   },
-  "updated_tpe": "2026-12-29 06:23:10"
+  "updated_tpe": "2026-12-29 07:16:14"
 }
