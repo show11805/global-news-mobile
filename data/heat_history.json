@@ -65,7 +65,7 @@
     "2026-12-11": {
       "all": {
         "robotics": 1,
-        "pcb": 21,
+        "pcb": 20,
         "semi": 18,
         "optics": 9,
         "server": 14,
@@ -275,7 +275,7 @@
     "2026-12-18": {
       "all": {
         "robotics": 31,
-        "pcb": 42,
+        "pcb": 41,
         "semi": 74,
         "optics": 28,
         "server": 12,
@@ -337,7 +337,7 @@
         "robotics": 21,
         "pcb": 13,
         "semi": 14,
-        "optics": 8,
+        "optics": 7,
         "server": 9,
         "csp": 43,
         "tw_policy": 0,
@@ -458,8 +458,8 @@
         "pcb": 29,
         "semi": 86,
         "optics": 16,
-        "server": 20,
-        "csp": 73,
+        "server": 19,
+        "csp": 71,
         "tw_policy": 0,
         "us_policy": 3,
         "fed": 0,
@@ -484,8 +484,8 @@
     },
     "2026-12-25": {
       "all": {
-        "robotics": 22,
-        "pcb": 25,
+        "robotics": 20,
+        "pcb": 23,
         "semi": 31,
         "optics": 22,
         "server": 12,
@@ -498,7 +498,7 @@
         "traditional": 0
       },
       "tw": {
-        "robotics": 2,
+        "robotics": 1,
         "pcb": 0,
         "semi": 0,
         "optics": 0,
@@ -605,11 +605,11 @@
     "2026-12-29": {
       "all": {
         "robotics": 36,
-        "pcb": 28,
-        "semi": 70,
+        "pcb": 27,
+        "semi": 69,
         "optics": 24,
-        "server": 28,
-        "csp": 87,
+        "server": 31,
+        "csp": 88,
         "tw_policy": 1,
         "us_policy": 5,
         "fed": 1,
@@ -634,94 +634,124 @@
     },
     "2026-12-30": {
       "all": {
-        "robotics": 37,
-        "pcb": 56,
-        "semi": 69,
-        "optics": 16,
-        "server": 20,
-        "csp": 91,
+        "robotics": 40,
+        "pcb": 52,
+        "semi": 65,
+        "optics": 14,
+        "server": 22,
+        "csp": 93,
         "tw_policy": 1,
         "us_policy": 1,
         "fed": 0,
-        "finance": 4,
-        "materials": 8,
+        "finance": 5,
+        "materials": 7,
         "traditional": 1
       },
       "tw": {
         "robotics": 0,
-        "pcb": 21,
-        "semi": 8,
-        "optics": 2,
-        "server": 1,
-        "csp": 4,
+        "pcb": 12,
+        "semi": 5,
+        "optics": 0,
+        "server": 0,
+        "csp": 3,
         "tw_policy": 0,
         "us_policy": 0,
         "fed": 0,
         "finance": 0,
-        "materials": 6,
+        "materials": 5,
         "traditional": 0
       }
     },
     "2026-12-31": {
       "all": {
-        "robotics": 55,
-        "pcb": 51,
-        "semi": 86,
-        "optics": 39,
-        "server": 36,
-        "csp": 61,
-        "tw_policy": 16,
+        "robotics": 33,
+        "pcb": 52,
+        "semi": 84,
+        "optics": 42,
+        "server": 30,
+        "csp": 58,
+        "tw_policy": 13,
         "us_policy": 2,
-        "fed": 7,
-        "finance": 17,
+        "fed": 2,
+        "finance": 18,
         "materials": 14,
-        "traditional": 15
+        "traditional": 14
       },
       "tw": {
-        "robotics": 15,
-        "pcb": 20,
-        "semi": 29,
-        "optics": 12,
-        "server": 4,
-        "csp": 2,
-        "tw_policy": 16,
+        "robotics": 13,
+        "pcb": 19,
+        "semi": 27,
+        "optics": 14,
+        "server": 2,
+        "csp": 3,
+        "tw_policy": 13,
         "us_policy": 2,
-        "fed": 7,
-        "finance": 16,
+        "fed": 2,
+        "finance": 17,
         "materials": 14,
-        "traditional": 15
+        "traditional": 14
       }
     },
     "2027-01-01": {
       "all": {
-        "robotics": 46,
-        "pcb": 16,
-        "semi": 49,
-        "optics": 5,
-        "server": 36,
-        "csp": 46,
-        "tw_policy": 18,
-        "us_policy": 25,
-        "fed": 18,
-        "finance": 18,
-        "materials": 11,
-        "traditional": 27
+        "robotics": 42,
+        "pcb": 23,
+        "semi": 57,
+        "optics": 11,
+        "server": 39,
+        "csp": 60,
+        "tw_policy": 16,
+        "us_policy": 27,
+        "fed": 19,
+        "finance": 17,
+        "materials": 9,
+        "traditional": 26
       },
       "tw": {
         "robotics": 10,
-        "pcb": 11,
+        "pcb": 16,
         "semi": 23,
-        "optics": 4,
+        "optics": 5,
         "server": 22,
-        "csp": 9,
-        "tw_policy": 16,
-        "us_policy": 23,
+        "csp": 8,
+        "tw_policy": 14,
+        "us_policy": 25,
         "fed": 18,
-        "finance": 17,
-        "materials": 11,
-        "traditional": 26
+        "finance": 16,
+        "materials": 9,
+        "traditional": 25
+      }
+    },
+    "2027-01-02": {
+      "all": {
+        "robotics": 8,
+        "pcb": 3,
+        "semi": 14,
+        "optics": 0,
+        "server": 9,
+        "csp": 15,
+        "tw_policy": 2,
+        "us_policy": 3,
+        "fed": 3,
+        "finance": 1,
+        "materials": 0,
+        "traditional": 4
+      },
+      "tw": {
+        "robotics": 1,
+        "pcb": 2,
+        "semi": 8,
+        "optics": 0,
+        "server": 6,
+        "csp": 7,
+        "tw_policy": 2,
+        "us_policy": 2,
+        "fed": 3,
+        "finance": 1,
+        "materials": 0,
+        "traditional": 4
       }
     }
   },
-  "updated_tpe": "2027-01-01 20:16:10"
+  "updated_tpe": "2027-01-02 07:16:10"
 }
